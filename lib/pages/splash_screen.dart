@@ -4,7 +4,7 @@ import 'package:ghumgham/pages/login.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SplashScreen extends StatefulWidget {
-  const new({super.key});
+  const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -14,7 +14,8 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
-    Timer(Duration(seconds: 2), () {
+
+    Timer(const Duration(seconds: 4), () {
       Navigator.pushReplacement(
         context,
         MaterialPageRoute(builder: (context) => Login()),
@@ -25,17 +26,36 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
-        color: Colors.blueGrey,
-        child: Center(
-          child: Text(
-            "GhumGham",
-            style: TextStyle(
-              fontSize: 40,
-              fontWeight: FontWeight.w700,
-              color: Colors.black,
+      backgroundColor: Colors.white60,
+      body: Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Image.asset(
+              'assets/images/u (2).png',
+              width: 300,
+              height: 200,
+              fit: BoxFit.contain,
             ),
-          ),
+            SizedBox(height: 8),
+            Text(
+              'GhumGham',
+              style: TextStyle(
+                fontSize: 40,
+                fontWeight: FontWeight.w700,
+                color: Colors.black,
+              ),
+            ),
+            SizedBox(height: 30),
+            SizedBox(
+              width: 30,
+              height: 30,
+              child: CircularProgressIndicator(
+                strokeWidth: 3,
+                color: Colors.black,
+              ),
+            ),
+          ],
         ),
       ),
     );
