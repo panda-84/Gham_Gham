@@ -193,32 +193,17 @@ class _LoginState extends State<Login> {
                             content: Text('Registration successful!'),
                           ),
                         );
-                      } else {
-                        errorTimer?.cancel();
-
-                        setState(() {
-                          showErrors = true;
-                        });
-
-                        errorTimer = Timer(const Duration(seconds: 3), () {
-                          if (!mounted) return;
-
-                          setState(() {
-                            showErrors = false;
-                          });
-                          _formKey.currentState?.validate();
-                        });
                       }
                     },
                     style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green,
-                      foregroundColor: Colors.white,
+                      backgroundColor: const Color.fromARGB(255, 3, 102, 6),
+                      foregroundColor: const Color.fromARGB(255, 239, 232, 232),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(25),
                       ),
                     ),
                     child: const Text(
-                      'Register',
+                      'Signup',
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.bold,
