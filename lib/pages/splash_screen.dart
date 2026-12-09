@@ -16,9 +16,11 @@ class _SplashScreenState extends State<SplashScreen> {
     super.initState();
 
     Timer(const Duration(seconds: 4), () {
+      if (!mounted) return;
+
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => Login()),
+        MaterialPageRoute(builder: (context) => const Login()),
       );
     });
   }
@@ -37,8 +39,8 @@ class _SplashScreenState extends State<SplashScreen> {
               height: 200,
               fit: BoxFit.contain,
             ),
-            SizedBox(height: 8),
-            Text(
+            const SizedBox(height: 8),
+            const Text(
               'GhumGham',
               style: TextStyle(
                 fontSize: 40,
@@ -46,8 +48,8 @@ class _SplashScreenState extends State<SplashScreen> {
                 color: Colors.black,
               ),
             ),
-            SizedBox(height: 30),
-            SizedBox(
+            const SizedBox(height: 30),
+            const SizedBox(
               width: 30,
               height: 30,
               child: CircularProgressIndicator(
