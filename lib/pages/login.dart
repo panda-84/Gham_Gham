@@ -1,3 +1,4 @@
+import 'package:ghumgham/pages/forget_password.dart';
 import 'package:ghumgham/pages/signup.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -134,7 +135,7 @@ class _LoginState extends State<Login> {
                     ),
                   ),
                 ),
-                SizedBox(height: 10),
+                SizedBox(height: 20),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -161,6 +162,36 @@ class _LoginState extends State<Login> {
                           fontWeight: FontWeight.bold,
                         ),
                       ),
+                    ),
+                  ],
+                ),
+                SizedBox(height: 5),
+
+                Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    const Text(
+                      "Don't have an account",
+                      style: TextStyle(fontSize: 14),
+                    ),
+                    SizedBox(height: 5),
+
+                    GestureDetector(
+                      child: const Text(
+                        "ForgetPassword",
+                        style: TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const ForgetPassword(),
+                          ),
+                        );
+                      },
                     ),
                   ],
                 ),
