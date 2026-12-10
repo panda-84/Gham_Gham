@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:ghumgham/pages/login.dart';
+import 'package:ghumgham/pages/signup.dart';
 import 'package:material_ui/material_ui.dart';
 
 class SplashScreen extends StatefulWidget {
@@ -20,7 +20,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (context) => const Login()),
+        MaterialPageRoute(builder: (context) => const Signup()),
       );
     });
   }
