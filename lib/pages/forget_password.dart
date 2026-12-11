@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'login.dart';
+
 class ForgetPassword extends StatefulWidget {
   const ForgetPassword({super.key});
 
@@ -22,7 +24,6 @@ class _ForgetPasswordState extends State<ForgetPassword> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.white70,
-
       body: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(20),
@@ -101,6 +102,24 @@ class _ForgetPasswordState extends State<ForgetPassword> {
                     child: const Text(
                       'Reset Password',
                       style: TextStyle(fontSize: 16),
+                    ),
+                  ),
+                ),
+
+                const SizedBox(height: 10),
+
+                TextButton(
+                  onPressed: () {
+                    Navigator.pushReplacement(
+                      context,
+                      MaterialPageRoute(builder: (context) => const Login()),
+                    );
+                  },
+                  child: const Text(
+                    'Back to Login',
+                    style: TextStyle(
+                      fontSize: 16,
+                      color: Color.fromARGB(255, 3, 102, 6),
                     ),
                   ),
                 ),

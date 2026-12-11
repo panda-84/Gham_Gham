@@ -1,3 +1,4 @@
+import 'package:ghumgham/pages/dashboard.dart';
 import 'package:ghumgham/pages/forget_password.dart';
 import 'package:ghumgham/pages/signup.dart';
 import 'package:material_ui/material_ui.dart';
@@ -118,6 +119,12 @@ class _LoginState extends State<Login> {
                           const SnackBar(content: Text('Login successful!')),
                         );
                       }
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const Dashboard(),
+                        ),
+                      );
                     },
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color.fromARGB(255, 3, 102, 6),
