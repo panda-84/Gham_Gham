@@ -1,6 +1,5 @@
+import 'package:ghumgham/pages/login.dart';
 import 'package:material_ui/material_ui.dart';
-
-import 'login.dart';
 
 class ForgetPassword extends StatefulWidget {
   const ForgetPassword({super.key});

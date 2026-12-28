@@ -142,7 +142,7 @@ class _LoginState extends State<Login> {
                     ),
                   ),
                 ),
-                SizedBox(height: 20),
+                const SizedBox(height: 20),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
@@ -150,7 +150,7 @@ class _LoginState extends State<Login> {
                       "Don't have an account",
                       style: TextStyle(fontSize: 14),
                     ),
-                    SizedBox(width: 5),
+                    const SizedBox(width: 5),
 
                     GestureDetector(
                       onTap: () {
@@ -163,7 +163,7 @@ class _LoginState extends State<Login> {
                       },
 
                       child: const Text(
-                        "-signup-",
+                        '-signup-',
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
@@ -172,7 +172,7 @@ class _LoginState extends State<Login> {
                     ),
                   ],
                 ),
-                SizedBox(height: 5),
+                const SizedBox(height: 5),
 
                 Column(
                   mainAxisAlignment: MainAxisAlignment.center,
@@ -181,11 +181,11 @@ class _LoginState extends State<Login> {
                       "Don't have an account",
                       style: TextStyle(fontSize: 14),
                     ),
-                    SizedBox(height: 5),
+                    const SizedBox(height: 5),
 
                     GestureDetector(
                       child: const Text(
-                        "ForgetPassword",
+                        'ForgetPassword',
                         style: TextStyle(
                           fontSize: 14,
                           fontWeight: FontWeight.bold,
