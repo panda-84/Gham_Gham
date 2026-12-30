@@ -22,10 +22,12 @@ class _DashboardState extends State<Dashboard> {
   final Duration animationDuration = const Duration(milliseconds: 300);
 
   final List<Widget> lstBottomScreen = const [
-    HomePage(),
-    ExplorePage(),
-    VidsPage(),
     ProfilePage(),
+    ExplorePage(),
+    HomePage(),
+
+    VidsPage(),
+
     FavPage(),
   ];
 
