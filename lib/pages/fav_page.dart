@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 class FavPage extends StatelessWidget {
-  const new({super.key});
+  const FavPage({super.key});
 
   @override
   Widget build(BuildContext context) {

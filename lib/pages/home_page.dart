@@ -1,4 +1,3 @@
-
 import 'package:material_ui/material_ui.dart';
 
 class HomePage extends StatelessWidget {
@@ -42,7 +41,10 @@ class HomePage extends StatelessWidget {
                 width: double.infinity,
                 color: greenColor,
                 padding: const EdgeInsets.fromLTRB(
-                  12, 12, 12, 20,
+                  12,
+                  12,
+                  12,
+                  20,
                 ),
                 child: Column(
                   children: [
@@ -105,8 +107,9 @@ class HomePage extends StatelessWidget {
                         ),
                         filled: true,
                         fillColor: const Color(0xFFF9F9F5),
-                        contentPadding:
-                            const EdgeInsets.symmetric(vertical: 16),
+                        contentPadding: const EdgeInsets.symmetric(
+                          vertical: 16,
+                        ),
                         border: OutlineInputBorder(
                           borderRadius: BorderRadius.circular(35),
                           borderSide: BorderSide.none,

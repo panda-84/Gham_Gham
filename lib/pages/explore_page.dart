@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 class ExplorePage extends StatelessWidget {
-  const new({super.key});
+  const ExplorePage({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 
 class VidsPage extends StatelessWidget {
-  const new({super.key});
+  const VidsPage({super.key});
 
   @override
   Widget build(BuildContext context) {
