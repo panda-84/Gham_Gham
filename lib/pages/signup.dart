@@ -1,7 +1,7 @@
+import 'dart:async';
+
 import 'package:ghumgham/pages/login.dart';
 import 'package:material_ui/material_ui.dart';
-
-import 'dart:async';
 
 class Signup extends StatefulWidget {
   const Signup({super.key});
@@ -40,7 +40,7 @@ class _SignupState extends State<Signup> {
               mainAxisSize: MainAxisSize.min,
               children: [
                 Image.asset('assets/images/u (2).png', width: 270, height: 250),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 SizedBox(
                   width: 400,
                   child: TextFormField(
@@ -57,14 +57,14 @@ class _SignupState extends State<Signup> {
                     },
                     decoration: InputDecoration(
                       labelText: 'Email address',
-                      prefixIcon: Icon(Icons.email),
+                      prefixIcon: const Icon(Icons.email),
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(10),
                       ),
                     ),
                   ),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 SizedBox(
                   width: 400,
                   child: TextFormField(
@@ -84,7 +84,7 @@ class _SignupState extends State<Signup> {
                     ),
                   ),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 SizedBox(
                   width: 400,
                   child: TextFormField(
@@ -105,7 +105,7 @@ class _SignupState extends State<Signup> {
                     ),
                   ),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
 
                 // Password field
                 SizedBox(
@@ -220,7 +220,7 @@ class _SignupState extends State<Signup> {
                       'Already have an account?',
                       style: TextStyle(fontSize: 15, color: Colors.black),
                     ),
-                    SizedBox(width: 5),
+                    const SizedBox(width: 5),
                     GestureDetector(
                       onTap: () {
                         Navigator.push(
@@ -231,7 +231,7 @@ class _SignupState extends State<Signup> {
                         );
                       },
 
-                      child: Text(
+                      child: const Text(
                         '-login-',
                         style: TextStyle(
                           fontSize: 15,
